@@ -10,7 +10,7 @@ use crate::run::output;
 
 /// The plugin API new plugins are written for, and the version of the SDK
 /// that targets it.
-const API: &str = "0.2.0";
+const API: &str = "0.3.0";
 
 #[derive(clap::Args)]
 pub struct Args {
